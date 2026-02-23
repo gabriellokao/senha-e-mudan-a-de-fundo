@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula JAVA</title>
+</head>
+<body>
+    
+    <h1 onmouseover="mostraAlerta()">
+        Passe o cursor aqui.
+    </h1>
+
+    <button onclick="alert('Bem mandado!')">Aperte-me!</button>
+
+    <h1 id="numero"> 0 </h1>
+    <button id="mais" onclick="somar()"> + </button>
+    <button id="menos" onclick="subtrair()"> - </button>
+    <button id="zera" onclick="apaga()"> Zera tudo</button>
+    <br><br>
+    <input type="color" name="cor" id="cor" onchange="mudarCor()">
+    <br><br>
+    <input type="password" name="senha" id="senha">
+    <button id="btn-senha" onclick="mostraEscondeSenha()">Mostrar🔓</button>
+
+    <script>
+        const btn = document.getElementById("btn-senha")
+        const caixaSenha = document.getElementById("senha")
+        const cor = document.getElementById("cor")
+        const numero = document.getElementById("numero")
+        const mais = document.getElementById("mais")
+        const menos = document.getElementById("menos")
+        const zera = document.getElementById("zera")
+
+        function mostraEscondeSenha() {
+            if (caixaSenha.type == "password") {
+                caixaSenha.type = "number"
+                bn.innerHTML = "Esconder🔒"
+            } else {
+                caixaSenha.type = "password"
+                btn.innerHTML = "Mostrar🔓"
+            }
+        } 
+
+        function mudarCor() {
+            console.log( cor.value )
+            document.body.style.backgroundColor = cor.value
+        }
+
+        var num = 0
+
+        function somar() {
+            num++
+            numero.innerHTML = num
+
+        }
+
+        function subtrair () {
+            num--
+            numero.innerHTML = num
+        }
+
+        function apaga() {
+            num = 0
+            numero.innerHTML = num
+        }
+
+
+        //alert("Você foi premiado!")
+       /*
+       if ( confirm("Deseja receber seu prêmio??") ) {
+        window.location.href="https://bet365.bet.br"
+       } else {
+        alert ("Ahhhhh que pena!")
+       }
+       
+      
+       var resposta = prompt(
+         "Responda a pergunta e ganhe um prêmio:\n" + 
+         "que país sedeou a copa do mundo de 1950???"
+       ) 
+
+       console.log(resposta)
+
+       if( resposta == "Brasil" )
+         if( confirm("Acertou!! Deseja receber seu prêmio??") ) {
+            window.location.href="https://bet365.bet.br"
+         }  else{ 
+           alert ("Ahhh...que pena") 
+         }
+
+       if( resposta == "brasil" ) 
+       if( confirm("Acertou!! Deseja receber seu prêmio??") ) {
+            window.location.href="https://bet365.bet.br"
+         } else{ 
+           alert ("Ahhh...que pena") 
+         }
+         */
+
+         function mostraAlerta() {
+            alert ("Opa...passou por cima de mim!")
+         }
+
+
+
+    </script>
+</body>
+</html>
